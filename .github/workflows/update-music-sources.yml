@@ -1,0 +1,37 @@
+name: Update ZeeMusic Sources
+
+on:
+  schedule:
+    # Twice daily at 02:00 UTC (10:00 Beijing) and 14:00 UTC (22:00 Beijing)
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-music-sources:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Auto-restock & probe LX music sources
+        run: python scripts/probe_music_sources.py
+
+      - name: Commit updated sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json sources/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: auto-restock and update ZeeMusic LX sources"
+            git push
+          fi
