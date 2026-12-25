@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:42:43Z",
+  "updatedAt": "2026-12-25T08:17:24Z",
   "repo": "tzo132/zeemusic-sources",
   "summary": {
     "count": 6,
@@ -26,15 +26,70 @@
         "kg",
         "mg"
       ],
-      "avgMs": 2821,
-      "uptime": 0.83,
+      "avgMs": 1766,
+      "uptime": 0.92,
       "file": "sources/src_01_f600412fe0.js",
       "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_01_f600412fe0.js",
       "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_01_f600412fe0.js",
       "sha256": "c630fa29c6f7f1b7"
     },
     {
-      "id": "zm_02_80d7bb737c",
+      "id": "zm_02_8a405a8ad5",
+      "name": "fish_music v1.10.1",
+      "version": "1.10.1",
+      "status": "available",
+      "platforms": [
+        "kw",
+        "wy",
+        "kg",
+        "tx",
+        "mg"
+      ],
+      "avgMs": 9578,
+      "uptime": 1.0,
+      "file": "sources/src_02_8a405a8ad5.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_02_8a405a8ad5.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_8a405a8ad5.js",
+      "sha256": "0324d943d4306937"
+    },
+    {
+      "id": "zm_03_190d29b415",
+      "name": "HYWmusic_公益版-lx_v1.3.2",
+      "version": "v1.3.2",
+      "status": "partial",
+      "platforms": [
+        "kw",
+        "tx",
+        "wy",
+        "qs"
+      ],
+      "avgMs": 1980,
+      "uptime": 1.0,
+      "file": "sources/src_03_190d29b415.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_190d29b415.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_190d29b415.js",
+      "sha256": "aed5c0cf66239f76"
+    },
+    {
+      "id": "zm_04_5014830ea8",
+      "name": "宇宙音源 v1.0.3",
+      "version": "1.0.3",
+      "status": "partial",
+      "platforms": [
+        "tx",
+        "wy",
+        "kw",
+        "qs"
+      ],
+      "avgMs": 3091,
+      "uptime": 1.0,
+      "file": "sources/src_04_5014830ea8.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_04_5014830ea8.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_5014830ea8.js",
+      "sha256": "c70be899dd537e28"
+    },
+    {
+      "id": "zm_05_80d7bb737c",
       "name": "三音源融合V9.9.9",
       "version": "9.9.9",
       "status": "partial",
@@ -42,84 +97,32 @@
         "wy",
         "kg",
         "kw",
-        "mg",
-        "qs"
+        "mg"
       ],
-      "avgMs": 5118,
+      "avgMs": 4215,
       "uptime": 1.0,
-      "file": "sources/src_02_80d7bb737c.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_02_80d7bb737c.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_80d7bb737c.js",
+      "file": "sources/src_05_80d7bb737c.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_05_80d7bb737c.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_80d7bb737c.js",
       "sha256": "2e519b936eb7c899"
     },
     {
-      "id": "zm_03_383ac0d3e2",
-      "name": "墨澜音乐源v2.4.1",
-      "version": "2.4.1",
-      "status": "partial",
-      "platforms": [
-        "wy",
-        "kg",
-        "qs"
-      ],
-      "avgMs": 2103,
-      "uptime": 1.0,
-      "file": "sources/src_03_383ac0d3e2.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_383ac0d3e2.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_383ac0d3e2.js",
-      "sha256": "b96f42afb57bf53a"
-    },
-    {
-      "id": "zm_04_190d29b415",
-      "name": "HYWmusic_公益版-lx_v1.3.2",
-      "version": "v1.3.2",
-      "status": "partial",
-      "platforms": [
-        "kw",
-        "wy",
-        "qs"
-      ],
-      "avgMs": 3403,
-      "uptime": 1.0,
-      "file": "sources/src_04_190d29b415.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_04_190d29b415.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_190d29b415.js",
-      "sha256": "aed5c0cf66239f76"
-    },
-    {
-      "id": "zm_05_5014830ea8",
-      "name": "宇宙音源 v1.0.3",
-      "version": "1.0.3",
+      "id": "zm_06_45d10645f1",
+      "name": "栖弦Dev1.1.2蛊",
+      "version": "橘子·最后更新·2026-11-19",
       "status": "partial",
       "platforms": [
         "tx",
         "wy",
-        "qs"
-      ],
-      "avgMs": 3802,
-      "uptime": 1.0,
-      "file": "sources/src_05_5014830ea8.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_05_5014830ea8.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_5014830ea8.js",
-      "sha256": "c70be899dd537e28"
-    },
-    {
-      "id": "zm_06_8a405a8ad5",
-      "name": "fish_music v1.10.1",
-      "version": "1.10.1",
-      "status": "partial",
-      "platforms": [
-        "wy",
         "kg",
-        "tx",
         "mg"
       ],
-      "avgMs": 13636,
-      "uptime": 1.0,
-      "file": "sources/src_06_8a405a8ad5.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_06_8a405a8ad5.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_8a405a8ad5.js",
-      "sha256": "0324d943d4306937"
+      "avgMs": 4913,
+      "uptime": 0.92,
+      "file": "sources/src_06_45d10645f1.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_06_45d10645f1.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_45d10645f1.js",
+      "sha256": "42c54cfcee9519e5"
     }
   ]
 }
