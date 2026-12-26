@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T07:55:58Z",
+  "updatedAt": "2026-12-26T18:31:35Z",
   "repo": "tzo132/zeemusic-sources",
   "summary": {
-    "count": 3,
+    "count": 6,
     "platforms": [
       "kw",
       "wy",
@@ -15,9 +15,9 @@
   },
   "sources": [
     {
-      "id": "zm_01_remote-fish",
-      "name": "fish_music",
-      "version": "1.10.0",
+      "id": "zm_01_afb46d0a8a",
+      "name": "fish  music 1.10.05",
+      "version": "1.10.5",
       "status": "available",
       "platforms": [
         "kw",
@@ -26,15 +26,34 @@
         "tx",
         "mg"
       ],
-      "avgMs": 11335,
-      "uptime": 0.92,
-      "file": "sources/src_01_remote-fish.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_01_remote-fish.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_01_remote-fish.js",
-      "sha256": "33c2a263934bf915"
+      "avgMs": 9240,
+      "uptime": 1.0,
+      "file": "sources/src_01_afb46d0a8a.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_01_afb46d0a8a.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_01_afb46d0a8a.js",
+      "sha256": "b8178d35bd719b45"
     },
     {
-      "id": "zm_02_80d7bb737c",
+      "id": "zm_02_7cbc09c499",
+      "name": "墨澜音乐源v2.5.0",
+      "version": "2.5.0",
+      "status": "partial",
+      "platforms": [
+        "tx",
+        "wy",
+        "kg",
+        "mg",
+        "qs"
+      ],
+      "avgMs": 3352,
+      "uptime": 1.0,
+      "file": "sources/src_02_7cbc09c499.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_02_7cbc09c499.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_7cbc09c499.js",
+      "sha256": "40eb82fb06841c8a"
+    },
+    {
+      "id": "zm_03_80d7bb737c",
       "name": "三音源融合V9.9.9",
       "version": "9.9.9",
       "status": "partial",
@@ -45,30 +64,65 @@
         "kw",
         "mg"
       ],
-      "avgMs": 4927,
+      "avgMs": 5855,
       "uptime": 1.0,
-      "file": "sources/src_02_80d7bb737c.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_02_80d7bb737c.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_80d7bb737c.js",
+      "file": "sources/src_03_80d7bb737c.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_80d7bb737c.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_80d7bb737c.js",
       "sha256": "2e519b936eb7c899"
     },
     {
-      "id": "zm_03_190d29b415",
-      "name": "HYWmusic_公益版-lx_v1.3.2",
-      "version": "v1.3.2",
+      "id": "zm_04_45d10645f1",
+      "name": "栖弦Dev1.1.2蛊",
+      "version": "橘子·最后更新·2026-11-19",
       "status": "partial",
       "platforms": [
-        "kw",
         "tx",
         "wy",
-        "qs"
+        "kg",
+        "mg"
       ],
-      "avgMs": 1884,
+      "avgMs": 5710,
+      "uptime": 0.83,
+      "file": "sources/src_04_45d10645f1.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_04_45d10645f1.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_45d10645f1.js",
+      "sha256": "42c54cfcee9519e5"
+    },
+    {
+      "id": "zm_05_c972da8450",
+      "name": "星海音乐源 v3.2.23",
+      "version": "v3.2.23",
+      "status": "partial",
+      "platforms": [
+        "wy",
+        "kg",
+        "kw",
+        "mg"
+      ],
+      "avgMs": 6859,
+      "uptime": 0.92,
+      "file": "sources/src_05_c972da8450.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_05_c972da8450.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_c972da8450.js",
+      "sha256": "32354bd9c539e15c"
+    },
+    {
+      "id": "zm_06_6b25af84a5",
+      "name": "安妮独家音源 v7.01 洛雪兼容版",
+      "version": "7.0.1",
+      "status": "partial",
+      "platforms": [
+        "kg",
+        "tx",
+        "wy"
+      ],
+      "avgMs": 3635,
       "uptime": 1.0,
-      "file": "sources/src_03_190d29b415.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_190d29b415.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_190d29b415.js",
-      "sha256": "aed5c0cf66239f76"
+      "file": "sources/src_06_6b25af84a5.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_06_6b25af84a5.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_6b25af84a5.js",
+      "sha256": "5618cfd2fadae256"
     }
   ]
 }
