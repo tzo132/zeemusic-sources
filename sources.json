@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:59:17Z",
+  "updatedAt": "2027-01-01T21:04:27Z",
   "repo": "tzo132/zeemusic-sources",
   "summary": {
     "count": 6,
@@ -26,7 +26,7 @@
         "kg",
         "mg"
       ],
-      "avgMs": 1936,
+      "avgMs": 959,
       "uptime": 0.58,
       "file": "sources/src_01_f600412fe0.js",
       "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_01_f600412fe0.js",
@@ -45,7 +45,7 @@
         "mg",
         "qs"
       ],
-      "avgMs": 8457,
+      "avgMs": 3310,
       "uptime": 1.0,
       "file": "sources/src_02_b840cb7dde.js",
       "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_02_b840cb7dde.js",
@@ -53,7 +53,43 @@
       "sha256": "cbe0b71261198236"
     },
     {
-      "id": "zm_03_4b451a5c8d",
+      "id": "zm_03_45d10645f1",
+      "name": "栖弦Dev1.1.2蛊",
+      "version": "橘子·最后更新·2026-11-19",
+      "status": "partial",
+      "platforms": [
+        "tx",
+        "wy",
+        "kg",
+        "mg"
+      ],
+      "avgMs": 1084,
+      "uptime": 1.0,
+      "file": "sources/src_03_45d10645f1.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_45d10645f1.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_45d10645f1.js",
+      "sha256": "42c54cfcee9519e5"
+    },
+    {
+      "id": "zm_04_6f254c802c",
+      "name": "星尘音源 V1.1.0",
+      "version": "1.1.0",
+      "status": "partial",
+      "platforms": [
+        "tx",
+        "wy",
+        "kg",
+        "mg"
+      ],
+      "avgMs": 4718,
+      "uptime": 1.0,
+      "file": "sources/src_04_6f254c802c.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_04_6f254c802c.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_6f254c802c.js",
+      "sha256": "ec53e8e43c8a1c01"
+    },
+    {
+      "id": "zm_05_4b451a5c8d",
       "name": "小Q_lxgateway聚合音源",
       "version": "1.0.0",
       "status": "partial",
@@ -64,66 +100,30 @@
         "mg",
         "qs"
       ],
-      "avgMs": 7661,
+      "avgMs": 10689,
       "uptime": 0.75,
-      "file": "sources/src_03_4b451a5c8d.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_03_4b451a5c8d.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_4b451a5c8d.js",
+      "file": "sources/src_05_4b451a5c8d.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_05_4b451a5c8d.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_4b451a5c8d.js",
       "sha256": "1795188483995f42"
     },
     {
-      "id": "zm_04_6183b6cac3",
-      "name": "裤佬SVIP音源(二改整合版) v3.1.0",
-      "version": "v3.1.0",
+      "id": "zm_06_650f22588d",
+      "name": "HelloWorld音源(中秋快乐)",
+      "version": "260925",
       "status": "partial",
       "platforms": [
-        "wy",
-        "kw",
         "kg",
+        "tx",
+        "wy",
         "mg"
       ],
-      "avgMs": 2311,
+      "avgMs": 5446,
       "uptime": 0.92,
-      "file": "sources/src_04_6183b6cac3.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_04_6183b6cac3.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_6183b6cac3.js",
-      "sha256": "575c6a9cde2db14a"
-    },
-    {
-      "id": "zm_05_80d7bb737c",
-      "name": "三音源融合V9.9.9",
-      "version": "9.9.9",
-      "status": "partial",
-      "platforms": [
-        "tx",
-        "wy",
-        "kg",
-        "mg"
-      ],
-      "avgMs": 3489,
-      "uptime": 1.0,
-      "file": "sources/src_05_80d7bb737c.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_05_80d7bb737c.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_80d7bb737c.js",
-      "sha256": "2e519b936eb7c899"
-    },
-    {
-      "id": "zm_06_45d10645f1",
-      "name": "栖弦Dev1.1.2蛊",
-      "version": "橘子·最后更新·2026-11-19",
-      "status": "partial",
-      "platforms": [
-        "tx",
-        "wy",
-        "kg",
-        "mg"
-      ],
-      "avgMs": 3728,
-      "uptime": 1.0,
-      "file": "sources/src_06_45d10645f1.js",
-      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_06_45d10645f1.js",
-      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_45d10645f1.js",
-      "sha256": "42c54cfcee9519e5"
+      "file": "sources/src_06_650f22588d.js",
+      "url": "https://fastly.jsdelivr.net/gh/tzo132/zeemusic-sources@main/sources/src_06_650f22588d.js",
+      "rawUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_650f22588d.js",
+      "sha256": "32ff5f7b44c1d7d0"
     }
   ]
 }
